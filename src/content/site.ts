@@ -31,7 +31,7 @@ export const APP_STORE_URL = process.env.NEXT_PUBLIC_APP_STORE_URL ?? null;
 // TODO: replace with the real support inbox before submitting to Google Play.
 // selah.app is not a registered domain yet — this is a placeholder, not a
 // working address.
-export const CONTACT_EMAIL = "support@selah.app";
+export const CONTACT_EMAIL = "support@selah.et";
 
 // TODO: replace with the registered legal entity and jurisdiction.
 export const LEGAL_ENTITY = "Selah";
