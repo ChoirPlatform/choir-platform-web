@@ -22,16 +22,17 @@ export function Team() {
           body={TEAM_INTRO.body}
         />
 
-        {TEAM_PLACEHOLDER ? (
+        {/* {TEAM_PLACEHOLDER ? (
           <p className="mt-6 text-center text-sm text-muted-foreground">
             Placeholder profiles &mdash; replace in{" "}
             <code className="rounded bg-muted px-1.5 py-0.5 text-xs">
               src/content/team.ts
             </code>
           </p>
-        ) : null}
+        ) : null} */}
 
-        <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-14 flex flex-wrap justify-center gap-5">
+          
           {TEAM.map((member) => (
             <li
               key={member.name + member.role}

@@ -19,25 +19,25 @@ export const TEAM_PLACEHOLDER = true;
 
 export const TEAM: TeamMember[] = [
   {
-    name: "TODO — Name",
-    role: "Founder & Product",
-    bio: "TODO — one line on why they started this and what they own day to day.",
+    name: "Yoseph Berhanu",
+    role: "Founder & Full stack Engineer",
+    bio: "Built the architecture, designed the UI using Flutter, and implemented the backend for the app.",
   },
   {
-    name: "TODO — Name",
-    role: "Mobile Engineering",
-    bio: "TODO — one line on their background and what they build.",
+    name: "Mihretab Birhanu",
+    role: "Co-founder & Backend Engineer",
+    bio: "Responsible for the backend systems and infrastructure that power our platform.",
   },
-  {
-    name: "TODO — Name",
-    role: "Backend & Infrastructure",
-    bio: "TODO — one line on their background and what they build.",
-  },
-  {
-    name: "TODO — Name",
-    role: "Design",
-    bio: "TODO — one line on their background and what they shape.",
-  },
+  // {
+  //   name: "TODO — Name",
+  //   role: "Backend & Infrastructure",
+  //   bio: "TODO — one line on their background and what they build.",
+  // },
+  // {
+  //   name: "TODO — Name",
+  //   role: "Design",
+  //   bio: "TODO — one line on their background and what they shape.",
+  // },
 ];
 
 export const TEAM_INTRO = {

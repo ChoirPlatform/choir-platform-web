@@ -51,6 +51,11 @@ export const FAQ: FaqItem[] = [
     answer:
       "Send a deletion request from the account deletion page and we will remove your account and personal data. The page sets out exactly what is deleted, what is retained, and how long it takes.",
   },
+  {
+    question: "How do I contact support? or Report on posts?",
+    answer:
+      "Email us at support@selah.et",
+  }
 ];
 
 export const FAQ_INTRO = {

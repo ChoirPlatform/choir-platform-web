@@ -22,7 +22,7 @@ export default function Home() {
       <HowItWorks />
       <Screenshots />
       <Team />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <Faq />
       <Cta />
     </>

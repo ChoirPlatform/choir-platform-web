@@ -18,7 +18,15 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = buildMetadata();
+export const metadata: Metadata = {
+  ...buildMetadata(),
+  icons: {
+    icon: "favicon_io/favicon.ico",
+    shortcut: "favicon_io/favicon-16x16.png",
+    apple: "favicon_io/apple-touch-icon.png",
+  }
+
+};
 
 export const viewport: Viewport = {
   themeColor: "#0b0a0f",
